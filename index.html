@@ -3,6 +3,10 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+        />
         <link rel="stylesheet" href="style.css" />
         <title>Test repo</title>
     </head>
@@ -10,5 +14,97 @@
         <div class="test">
             <h1>Hello world</h1>
         </div>
+
+        <!-- Slider main container -->
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide">
+                    <img
+                        src="static/ahmetyuksek-trees-9429634.jpg"
+                        alt="Image 1"
+                    />
+                </div>
+                <div class="swiper-slide">
+                    <img
+                        src="static/manri1965-italy-10185991.jpg"
+                        alt="Image 2"
+                    />
+                </div>
+                <div class="swiper-slide">
+                    <img
+                        src="static/raghavdduck-mountain-10205639.jpg"
+                        alt="Image 3"
+                    />
+                </div>
+                <div class="swiper-slide">
+                    <img
+                        src="static/ahmetyuksek-trees-9429634.jpg"
+                        alt="Image 1"
+                    />
+                </div>
+                <div class="swiper-slide">
+                    <img
+                        src="static/manri1965-italy-10185991.jpg"
+                        alt="Image 2"
+                    />
+                </div>
+                <div class="swiper-slide">
+                    <img
+                        src="static/raghavdduck-mountain-10205639.jpg"
+                        alt="Image 3"
+                    />
+                </div>
+            </div>
+
+            <div class="swiper-pagination"></div>
+
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script>
+            const swiper = new Swiper(".swiper", {
+                // Optional parameters
+                loop: true,
+
+                autoplay: {
+                    delay: 2500,
+                    disableOnInteraction: false,
+                },
+
+                slidesPerView: 1,
+                spaceBetween: 10,
+
+                breakpoints: {
+                    640: {
+                        slidesPerView: 2,
+                        spaceBetween: 20,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                        spaceBetween: 30,
+                    },
+                },
+
+                // If we need pagination
+                pagination: {
+                    el: ".swiper-pagination",
+                },
+
+                // Navigation arrows
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+
+                // And if we need scrollbar
+                scrollbar: {
+                    el: ".swiper-scrollbar",
+                },
+            });
+        </script>
     </body>
 </html>
